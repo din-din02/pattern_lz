@@ -1,5 +1,5 @@
 class Car:
-    _k = None  # Приватная переменная для хранения единственного экземпляра
+    _k = None  # Приватная переменная
 
     def __new__(cls, *args, **kwargs):
         if cls._k is None:

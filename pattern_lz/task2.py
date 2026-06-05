@@ -8,11 +8,11 @@ class Naushniki(ABC):
 
 class badnaushnik(Naushniki):
     def play_sound(self, track_name: str):
-        print(f" В Проводных наушниках звучит трек: '{track_name}' звук хороший")
+        print(f"В Проводных наушниках звучит трек: '{track_name}' звук хороший")
 
 class Krutou(Naushniki):
     def play_sound(self, track_name: str):
-        print(f" В Bluetooth-наушниках звучит трек: '{track_name}' сигнал нормалек")
+        print(f"В Bluetooth-наушниках звучит трек: '{track_name}' сигнал нормальный")
 
 #Телефоны(это абстракция)
 
@@ -26,6 +26,6 @@ class Phone:
 
 class KrutoyPhone(Phone):
     def share_audio(self, track: str):
-        print(f"Смартфон делится музычкой")
+        print(f"Смартфон делится музыкой")
         self.headphones.play_sound(track)
 
